@@ -156,8 +156,11 @@ A curated list of the best open-source agent & infrastructure fleet management s
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global IT Infrastructure Monitoring (ITIM) and agent fleet management market is estimated at **$13.7B–$14.2B in 2026** (up from ~$12.8B–$13.1B in 2025, growing at ~6.8%–7.2% CAGR). The sector is **moderately fragmented**: hyperscalers (AWS, Azure, GCP) and major observability incumbents (Datadog) command large enterprise footprints, while specialized open-source and SaaS platforms compete across configuration management, endpoint visibility, Zero Trust mesh networking, and edge/IoT orchestration.
 
-* [Datadog Fleet Automation & Agent Management](https://datadoghq.com) - Cloud observability platform offering centralized visibility, remote configuration, and version upgrades across thousands of deployed Datadog Agents and OpenTelemetry collectors.
-
-* [AWS Systems Manager (SSM)](https://amazon.com) - Unified cloud operations hub for automating patching, running remote commands (Run Command), Session Manager access, and fleet inventory across EC2 and hybrid servers.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [AWS Systems Manager (SSM)](https://amazon.com) | Unified cloud operations hub for automating patching, running remote commands (Run Command), Session Manager access, and fleet inventory across EC2 and hybrid servers. | Core features $0; Advanced Parameters $0.05/parameter/month | Always free for core features (Run Command, Session Manager, Patch Manager, Fleet Manager) + up to 10,000 Standard Parameters (4 KB max) per region; Just-in-Time Node Access free for current + 1 billing cycle | ~$128.7B (AWS FY2025 revenue) |
+| [Datadog Fleet Automation & Agent Management](https://datadoghq.com) | Cloud observability platform offering centralized visibility, remote configuration, and version upgrades across thousands of deployed Datadog Agents and OpenTelemetry collectors. | Infrastructure Pro: $15/host/month (billed annually) or $18/host/month on-demand | Always-free tier: up to 5 hosts with 1-day metric retention | ~$3.43B FY2025 revenue (~$55B–$65B market cap) |
